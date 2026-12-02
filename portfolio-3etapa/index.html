@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portifólio Ryan Ferreira</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+        
+        
+        <script src="https://kit.fontawesome.com/07f8344855.js" crossorigin="anonymous"></script>
+    </head>
+    <body onload="loadpage()" class="darkmode">
+        
+        <section class="main " >
+            <header>
+                <div class="HeaderButtons">
+                    <a href="#"><p>Ryan</p></a>
+                </div class="HeaderButtons">
+                
+                <div id="HeaderSpace"></div>
+        
+                <div class="HeaderButtons hederleft">
+                    <a href="#projetos"><p>Projects</p></a>
+                </div>
+                <div class="HeaderButtons hederleft">
+                    <a href="#About-me"><p>About</p></a>
+                </div>
+                <div class="HeaderButtons hederleft">
+                    <a href="#skills"><p>Skills</p></a>
+                </div>
+        
+                <div class="HeaderButtons hederleft">
+                    <a href="https://www.instagram.com/i_ryan_ferreira/" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <div class="HeaderButtons hederleft">
+                    <a href="https://github.com/2Ryck5" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+
+                <div class="HeaderButtons Mode" id="MOON">
+                    <a  onclick="ChangeThemeButton()" >
+                        <i class="fa-solid fa-moon"></i>
+                    </a>
+                </div>
+
+                <div class="HeaderButtons" id="SUN">
+                    <a onclick="ChangeThemeButton()">
+                        <i class="fa-regular fa-sun"></i>
+                    </a>
+                </div>
+            </header>
+
+            <div id="mainText" class="sections secoes">
+                <div>
+                    <div id="TextMain">
+                        <h2>HELLO!</h2>
+                        <div id="animatedText" >
+                            <h1><span id="TextAnimation"></span></h1>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div id="ButtonsMain">
+                    <div class="MainButton">
+                        <a >Sites</a>
+                        
+                    </div>
+                    <div class="MainButton">
+                        <a >Jogos</a>
+                    </div>
+                    <div class="MainButton">
+                        <a >Apps</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="Divisoria">
+                <img src="imgs/Rectangle 3.png" alt="">
+            </div>
+
+        </section>
+        <section id="projetos" class="sections secoes">
+            
+            <h1>Alguns Projetos:</h1>
+            <div id="projetos_imgs">
+                <a href="https://github.com/2Ryck5/mastemind" id="projeto1" class="projetoarea" target="_blank">
+                    <div >
+                        <span class="projeto-texto">Jogo MasterMind em Python</span>
+                    </div>
+                </a>
+                <a href="https://github.com/2Ryck5/Crud" id="projeto2" class="projetoarea" target="_blank">
+                    <div>
+                        <span class="projeto-texto">Projeto de GRUD usando C# e MySql</span>
+                    </div>
+                </a>
+                <a href="https://github.com/2Ryck5/Calculadora-PySide6" id="projeto3" class="projetoarea" target="_blank">
+                    <div>
+                        <span class="projeto-texto">Calculadora usando PySide6</span>
+                    </div>
+                </a>
+                <a href=""  id="projeto4" class="projetoarea" target="_blank">
+                    <div>
+                        <span class="projeto-texto">Projeto 4</span>
+                    </div>
+                </a>
+            </div>
+            
+
+        </section>
+        <section id="About-me" class="secoes">
+            <div id="About_container">
+                <div id="TitleAbout"><h1>Sobre mim:</h1></div>
+                <div id="ImageAbout"> <img src="imgs/QuarbleIcon_8.webp" alt=""></div>
+                <div id="TextAbout">
+                    <p>
+                        Sou Ryan Ferreira Barros, um entusiasta da tecnologia dando meus primeiros passos profissionais na programação. Meu interesse começou cedo, quando passei a desmontar e montar computadores e explorar os recursos do Windows. Desde então, mergulhei fundo no universo tech, sempre buscando expandir meu conhecimento e testar novas tecnologias. Já explorei uma gama de ferramentas e linguagens, como HTML/CSS, JavaScript, C#, Python, Linux, MySQL, além de me aventurar em edições com Photoshop, softwares de edição de vídeo e, recentemente, em Java. Estou animado com as possibilidades e pronto para crescer ainda mais nesse campo dinâmico!
+                    </p>
+                </div>
+
+            </div>
+            <div id="linhas">
+                <div class="linha1 LinhaDivAbout"></div>
+                <div class=" linha2 LinhaDivAbout"></div>
+            </div>
+        </section>
+        <section id="skills" class="secoes">
+            <div id="ContainerSkills">
+                <div id="TitleSkills">
+                    <h1>Skills</h1>
+                </div>
+                <div id="TextSkills">
+                    <div id="BlueDetail"></div>
+                    <div class="BarSkillBlue"><p>Python</p></div>
+                    <div class="BarSkillBlue"><p>c#</p></div>
+                    <div class="BarSkillBlue"><p>HTML/CSS </p></div>
+                    <div class="BarSkillBlue"><p>JavaScript</p></div>
+                    <div class="BarSkillBlue"><p>Photoshop </p></div>
+                    <div class="BarSkillBlue"><p>Linux</p></div>
+                    <div class="BarSkillBlue"></div>
+                </div>
+                <div id="RangeSkills">
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete python"></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete csharp "></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete html"></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete js"></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete photoshop"></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill">
+                        <div class="BarSkillDiv">
+                            <div class="BarSkillComplete linux"></div>
+                        </div>
+                    </div>
+                    <div class="BarSkill"></div>
+                </div>
+                <div id="SpaceSkills"></div>
+                
+            </div>
+            <div></div>
+        </section>
+        <section id="Contact" class="secoes">
+            <div id="ContactTitle"><h1>Entre em contato</h1></div>
+            <div id="ContactForm">
+                <form action="">
+                    <input type="text" placeholder="Digite seu nome">
+                    <input type="email" placeholder="Digite seu email">
+                    <input type="submit">
+                </form>
+            </div>
+            <div id="ContactMessage">
+                <textarea name="" id="" placeholder="Digite sua mensagem"></textarea>
+            </div>
+        </section>
+        <footer>
+            <div id="FooterLogos">
+                <a href="https://www.instagram.com/i_ryan_ferreira/" target="_blank"><i class="fa-brands fa-instagram fa-footer"></i></a>
+            
+                <div id="spacefooter"></div>
+                <a href="https://github.com/2Ryck5" target="_blank"><i class="fa-brands fa-github fa-footer"></i></a>
+            </div>
+            <p>(31) 9 8580-0443</p>
+            <p>ryanferreira4883@gmail.com</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
